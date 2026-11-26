@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋</h1>
 
-<!--
-**Queleri/Queleri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://media.giphy.com/media/l2R0aUFFfV8OIo4nu/giphy.gif" width="400"/>
+</div>
 
-Here are some ideas to get you started:
+<div align="center">
+  <a href="https://t.me/egd_220">
+    <img src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+  <a href="mailto:ivan.ushakov2019@mail.ru">
+    <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=maildotru&logoColor=white"/>
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Languages and Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=java,maven,git,linux&theme=dark"/>
+</div>
+
+## 📚 Currently Learning
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,postgres,docker&theme=dark"/>
+</div>
